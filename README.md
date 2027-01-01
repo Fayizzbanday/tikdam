@@ -1,11 +1,11 @@
 # TIKDAM.
 
 ```text
-  ┌─────────────────────────────────────────────────────────────┐
-  │  TIKDAM // INTEL RECON  [v1.0.0]                            │
-  │  AUTOMATED PROFILE RECONNAISSANCE & TARGET INTELLIGENCE     │
-  │  by Fayizzbanday                                            │
-  └─────────────────────────────────────────────────────────────┘
+  
+    TIKDAM // INTEL RECON  [v1.0.0]                            
+    AUTOMATED PROFILE RECONNAISSANCE & TARGET INTELLIGENCE     
+    by Fayizzbanday                                            
+ 
 ```
 
 By [Fayizzbanday](https://github.com/Fayizzbanday) · Source: [github.com/Fayizzbanday/tikdam](https://github.com/Fayizzbanday/tikdam)
