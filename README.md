@@ -2,7 +2,7 @@
 
 ```text
   
-    TIKDAM // INTEL RECON  [v1.0.0]                            
+    TIKDAM [v1.0.0]                            
     AUTOMATED PROFILE RECONNAISSANCE & TARGET INTELLIGENCE     
     by Fayizzbanday                                            
  
